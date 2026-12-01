@@ -1,8 +1,9 @@
-# civipass-legal
+# benvela-legal
 
-Las páginas públicas de Benvela (antes Civipass; el repo conserva el nombre
-hasta que se renombre a benvela-legal), servidas con GitHub Pages en
-https://viclop1.github.io/civipass-legal/. La app las abre desde Ajustes
+Las páginas públicas de Benvela (antes Civipass), servidas con GitHub Pages en
+https://viclop1.github.io/benvela-legal/. El repo se llamaba `civipass-legal`
+hasta el 1-12-2026; con ese nombre hay ahora otro repo que solo redirige aquí,
+porque la 1.0 de iOS enlaza a la dirección antigua. La app las abre desde Ajustes
 (`lib/core/config/links.dart` en el repo `civipass`) y las fichas de las
 tiendas enlazan a ellas.
 
