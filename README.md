@@ -11,12 +11,13 @@ tiendas enlazan a ellas.
 | --- | --- |
 | `fr/confidentialite.html` | Política de privacidad, texto de referencia |
 | `en/privacy.html` | La misma política en inglés |
-| `fr/assistance.html`, `en/support.html` | Ayuda y contacto (Apple exige una URL de soporte que se pueda abrir) |
-| `index.html` | Portada con los cuatro enlaces |
+| `pt/privacidade.html` | La misma política en portugués europeo, íntegra: la pide la ley portuguesa |
+| `fr/assistance.html`, `en/support.html`, `pt/ajuda.html` | Ayuda y contacto (Apple exige una URL de soporte que se pueda abrir) |
+| `index.html` | Portada con los seis enlaces |
 
 ## Publicar una versión de la política
 
-Las dos políticas llevan una línea de borrador y la fecha sin poner hasta que
+Las tres políticas llevan una línea de borrador y la fecha sin poner hasta que
 la abogada da el visto bueno. Entonces:
 
     python3 publicar.py AAAA-MM-DD

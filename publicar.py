@@ -3,8 +3,9 @@
 
     python3 publicar.py 2026-12-01
 
-Removes the "BROUILLON / DRAFT" line of both privacy policies and writes the
-date, in French and in English, where the placeholder is. Refuses if a draft
+Removes the "BROUILLON / DRAFT / RASCUNHO" line of the three privacy policies
+and writes the date, in French, English and Portuguese, where the placeholder
+is. Refuses if a draft
 line or a "[...]" placeholder would be left behind, so a half-finished policy
 never reaches GitHub Pages. Nothing else in the text changes.
 """
@@ -15,9 +16,12 @@ import sys
 
 MONTHS_FR = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet',
              'août', 'septembre', 'octobre', 'novembre', 'décembre']
+MONTHS_PT = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho',
+             'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
 PAGES = {
     'fr/confidentialite.html': ('[date de publication]', lambda d: f'{d.day} {MONTHS_FR[d.month - 1]} {d.year}'),
     'en/privacy.html': ('[publication date]', lambda d: d.strftime('%-d %B %Y')),
+    'pt/privacidade.html': ('[data de publicação]', lambda d: f'{d.day} de {MONTHS_PT[d.month - 1]} de {d.year}'),
 }
 
 
@@ -33,7 +37,7 @@ def main() -> None:
         if text.count(placeholder) != 1:
             raise SystemExit(f'{name}: expected exactly one {placeholder}')
         text = text.replace(placeholder, fmt(day))
-        if re.search(r'BROUILLON|DRAFT|\[[a-z ]+\]', text):
+        if re.search(r'BROUILLON|DRAFT|RASCUNHO|\[[a-zçãé ]+\]', text):
             raise SystemExit(f'{name}: a draft line or a [placeholder] is still there')
         path.write_text(text, encoding='utf-8')
         print(f'{name}: published, dated {fmt(day)}')
