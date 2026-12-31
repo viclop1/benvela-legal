@@ -13,7 +13,8 @@ tiendas enlazan a ellas.
 | `en/privacy.html` | La misma política en inglés |
 | `pt/privacidade.html` | La misma política en portugués europeo, íntegra: la pide la ley portuguesa |
 | `fr/assistance.html`, `en/support.html`, `pt/ajuda.html` | Ayuda y contacto (Apple exige una URL de soporte que se pueda abrir) |
-| `index.html` | Portada con los seis enlaces |
+| `es/ayuda.html`, `ar/help.html` | La ayuda en español y en árabe. La política solo está en francés, inglés y portugués, y estas dos enlazan a las dos primeras |
+| `index.html` | Portada con los ocho enlaces |
 
 ## Publicar una versión de la política
 
