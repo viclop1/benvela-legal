@@ -19,7 +19,7 @@ MONTHS_FR = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet',
 MONTHS_PT = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho',
              'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
 PAGES = {
-    'fr/confidentialite.html': ('[date de publication]', lambda d: f'{d.day} {MONTHS_FR[d.month - 1]} {d.year}'),
+    'fr/confidentialite.html': ('[date de publication]', lambda d: f'{"1er" if d.day == 1 else d.day} {MONTHS_FR[d.month - 1]} {d.year}'),
     'en/privacy.html': ('[publication date]', lambda d: d.strftime('%-d %B %Y')),
     'pt/privacidade.html': ('[data de publicação]', lambda d: f'{d.day} de {MONTHS_PT[d.month - 1]} de {d.year}'),
 }
